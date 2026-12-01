@@ -1,0 +1,7 @@
+runtime/
+__pycache__/
+*.pyc
+.env
+*.sqlite3
+*.sqlite3-*
+*.db
